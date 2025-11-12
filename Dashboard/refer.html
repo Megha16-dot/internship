@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDUTech | Refer & Share</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .refer-container {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      max-width: 850px;
+      margin: auto;
+      margin-top: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .refer-container h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .refer-container p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .referral-box {
+      background: #f5f9ff;
+      padding: 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    .referral-code {
+      font-size: 18px;
+      font-weight: bold;
+      color: var(--primary);
+    }
+
+    .copy-btn {
+      padding: 8px 15px;
+      border: none;
+      background: var(--primary);
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .reward-box {
+      margin-top: 25px;
+      padding: 20px;
+      background: #fff3e0;
+      border-left: 4px solid #ff9800;
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    .reward-box h3 {
+      color: #e65100;
+      margin-bottom: 10px;
+    }
+
+    .social-share {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .social-share img {
+      width: 35px;
+      height: 35px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .social-share img:hover {
+      transform: scale(1.1);
+    }
+  </style>
+
+  <script>
+    function copyCode() {
+      const code = document.getElementById('refCode').innerText;
+      navigator.clipboard.writeText(code);
+      alert('Referral code copied to clipboard!');
+    }
+  </script>
+</head>
+
+<body>
+  <aside>
+    <div>
+      <div class="logo">EDUTech</div>
+      <nav>
+        <ul>
+          <li onclick="location.href='index.html'">🏠 Home</li>
+          <li>📺 Live Classes</li>
+          <li>💬 Doubts</li>
+          <li>🧩 Test Series</li>
+          <li>📘 E-Books</li>
+          <li>📚 Demo Sess</li>
+          <li class="active">🤝 Refer & Share</li>
+          <li onclick="location.href='faq.html'">❓ FAQs</li>
+          <li onclick="location.href='privacy.html'">🔒 Privacy Policy</li>
+        </ul>
+      </nav>
+    </div>
+
+    <div>
+      <nav>
+        <ul>
+          <li>👤 My Profile</li>
+          <li onclick="location.href='login.html'">🚪 Sign Out</li>
+        </ul>
+      </nav>
+      <div class="socials">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" />
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733609.png" />
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" />
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" />
+      </div>
+      <footer>© 2025 EDUTech</footer>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <div class="search-bar">🔍 <input type="text" placeholder="Search..." /></div>
+      <div class="user">👤 Hi, Kumari Megha</div>
+    </header>
+
+    <div class="refer-container">
+      <h2>Refer & Earn Rewards</h2>
+      <p>Invite your friends to join <strong>EDUTech</strong> and earn exciting rewards for every successful referral!</p>
+
+      <div class="referral-box">
+        <div class="referral-code" id="refCode">EDU-MEGHA-2025</div>
+        <button class="copy-btn" onclick="copyCode()">Copy Code</button>
+      </div>
+
+      <div class="reward-box">
+        <h3>🎁 What You Get</h3>
+        <p>✅ Get <strong>₹100 credit</strong> for every friend who signs up using your referral code.</p>
+        <p>✅ Your friend gets a <strong>10% discount</strong> on their first purchase.</p>
+        <p>✅ Use the credit for buying any course on EDUTech.</p>
+      </div>
+
+      <h3 style="margin-top: 25px; color: #333">Share with Friends</h3>
+      <div class="social-share">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" title="Share on WhatsApp" />
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" title="Share on Twitter" />
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" title="Share on Facebook" />
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" title="Share on YouTube" />
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDUTech | Demo Sessions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .demo-container {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      max-width: 1000px;
+      margin: auto;
+      margin-top: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    }
+
+    .demo-container h2 {
+      font-size: 22px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .demo-container p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .video-card {
+      background: #f9fbff;
+      border: 1px solid var(--border);
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+      transition: 0.3s;
+    }
+
+    .video-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .video-card h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <aside>
+    <div>
+      <div class="logo">EDUTech</div>
+      <nav>
+        <ul>
+          <li onclick="location.href='index.html'">🏠 Home</li>
+          <li>📺 Live Classes</li>
+          <li>💬 Doubts</li>
+          <li>🧩 Test Series</li>
+          <li>📘 E-Books</li>
+          <li class="active">📚 Demo Sess</li>
+          <li onclick="location.href='refer.html'">🤝 Refer & Share</li>
+          <li onclick="location.href='faq.html'">❓ FAQs</li>
+          <li onclick="location.href='privacy.html'">🔒 Privacy Policy</li>
+        </ul>
+      </nav>
+    </div>
+
+    <div>
+      <nav>
+        <ul>
+          <li>👤 My Profile</li>
+          <li onclick="location.href='login.html'">🚪 Sign Out</li>
+        </ul>
+      </nav>
+      <div class="socials">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" />
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733609.png" />
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" />
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" />
+      </div>
+      <footer>© 2025 EDUTech</footer>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <div class="search-bar">🔍 <input type="text" placeholder="Search..." /></div>
+      <div class="user">👤 Hi, Kumari Megha</div>
+    </header>
+
+    <div class="demo-container">
+      <h2>Demo Sessions</h2>
+      <p>Why choosen EduTech.</p>
+
+      <div class="video-grid">
+
+        <div class="video-card">
+          <h3>Software Development with AI</h3>
+          <video controls>
+            <source src="videos/demo1.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <h3>Artificial Intelligence Basics</h3>
+          <video controls>
+            <source src="videos/demo2.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <h3>AI Automation Overview</h3>
+          <video controls>
+            <source src="videos/demo3.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <h3>AI Agents Introduction</h3>
+          <video controls>
+            <source src="videos/demo4.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <h3>Research Consultancy Training</h3>
+          <video controls>
+            <source src="videos/demo5.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <h3>MD Simulation Basics</h3>
+          <video controls>
+            <source src="videos/demo6.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+      </div>
+    </div>
+  </main>
+</body>
+</html>
